@@ -1,4 +1,4 @@
-/* Type selector for body - font family and font size */
+
 body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
@@ -8,7 +8,7 @@ body {
     background-image:linear-gradient(rgba(91, 91, 226, 0.304),white,rgba(91, 91, 226, 0.304)) ;
 }
 
-/* Header styling */
+
 header {
     text-align: center;
     margin-bottom: 30px;
@@ -20,7 +20,7 @@ header h1 {
     font-weight: bold;
 }
 
-/* Table styling */
+
 table {
     width: 100%;
     max-width: 800px;
@@ -30,7 +30,7 @@ table {
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
-/* Caption styling - enlarged font size */
+
 caption {
     font-size: 24px;
     font-weight: bold;
@@ -40,7 +40,6 @@ caption {
     background-color: #ecf0f1;
 }
 
-/* Header row styling - colored with background-color and color */
 thead tr {
     background-color: #3498db;
     color: #ffffff;
@@ -52,14 +51,13 @@ th {
     font-weight: bold;
 }
 
-/* Data row styling */
+
 td {
     padding: 12px;
     border-bottom: 1px solid #ddd;
     color: #333;
 }
 
-/* Alternate row coloring for better readability */
 tbody tr:nth-child(even) {
     background-color: #f9f9f9;
 }
